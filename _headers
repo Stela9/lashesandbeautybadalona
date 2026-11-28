@@ -21,3 +21,9 @@
 
 /assets/*.css
   Cache-Control: public, max-age=0, must-revalidate
+
+/favicon*
+  Cache-Control: public, max-age=604800
+
+/apple-touch-icon.png
+  Cache-Control: public, max-age=604800

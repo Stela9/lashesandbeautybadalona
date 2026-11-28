@@ -14,6 +14,7 @@ Web: https://lashesandbeautybadalona.es — sitio estático publicado con Cloudf
 | `assets/video/` | Vídeo del centro y su imagen de portada |
 | `assets/fonts/` | Tipografías (servidas desde la propia web, sin Google Fonts) |
 | `_headers` | Cabeceras de seguridad y caché de Cloudflare Pages |
+| `favicon.ico`, `favicon.svg`, `favicon-*.png`, `apple-touch-icon.png`, `site.webmanifest` | Logo de la pestaña y de los resultados de Google (deben ser archivos reales, no `data:`) |
 | `404.html`, `robots.txt`, `sitemap.xml` | Página de error, instrucciones para buscadores y mapa del sitio |
 | `assets/site.css` | Estilos compartidos por todas las páginas |
 | `assets/menu.js` | Menú desplegable del móvil (todas las páginas) |
