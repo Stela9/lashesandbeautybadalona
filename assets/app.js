@@ -13,19 +13,6 @@ const t = s => (s && Object.prototype.hasOwnProperty.call(I18N, s)) ? I18N[s] : 
 
 /* price: precio en euros.  old: precio anterior tachado (opcional).
    retoque: precio del retoque (opcional).  badge: etiqueta destacada (opcional). */
-/* ===== BLACK FRIDAY =====
-   Se muestra automáticamente hasta la fecha BF_HASTA y después desaparece sola. */
-const BF_HASTA = document.getElementById("bf-banner").dataset.hasta;   // se edita en index.html (aviso de Black Friday)
-const BLACK_FRIDAY = [
-    { sub:"Promociones Black Friday", note:"Para citas hasta el 30 de noviembre.", items:[
-        { name:"Microblading / micropigmentación de cejas", desc:"Cejas perfectas y naturales a un precio único. Incluye un retoque a las 4 semanas.", price:150, old:250, badge:"-40%", wa:true },
-        { name:"Remodelación corporal I-MODEL · Bono 10 sesiones", desc:"Tonificación, reducción de celulitis, quema de grasa y moldeado de la figura. Precio normal: 49 € por sesión. Bono válido durante 1 año desde la compra.", price:195, old:490, badge:"-60%", wa:true },
-        { name:"Dermapen con exosomas · Bono 4 sesiones", desc:"Regeneración anti-edad extrema: más firmeza y elasticidad, menos arrugas y poros. Precio normal: 79 € por sesión. Bono válido durante 1 año desde la compra.", price:195, old:316, badge:"-38%", wa:true },
-        { name:"Hydraface – limpieza facial profunda", desc:"Limpieza profunda, dermoabrasión, exfoliación, extracción de impurezas e hidratación.", time:"1 h 15 min", price:59, old:99, badge:"-40%", wa:true } ]},
-];
-const BF_ACTIVO = Date.now() < new Date(BF_HASTA).getTime();
-/* ======================== */
-
 /* Descripción de cada foto para quien no puede verla */
 const IMG_ALT = {
   "lifting-tinte": "Pestañas naturales elevadas y tintadas tras un lifting",
@@ -50,7 +37,7 @@ const IMG = {
   "efecto-mojado": "/assets/img/efecto-mojado.jpg"
 };
 
-let SERVICES = {
+const SERVICES = {
   "Cejas": [
     { sub:"Diseño y depilación con hilo", items:[
         { name:"Depilación de cejas con hilo", desc:"Técnica natural y nada agresiva, ideal para pieles sensibles.", time:"15 min", price:11 },
@@ -134,10 +121,6 @@ document.querySelectorAll(".js-wa-gift").forEach(a => a.href = `https://wa.me/${
 document.getElementById("year").textContent = new Date().getFullYear();
 
 const tabsEl = document.getElementById("tabs"), listEl = document.getElementById("services");
-if (BF_ACTIVO) {
-  SERVICES = { "Black Friday": BLACK_FRIDAY, ...SERVICES };
-  document.getElementById("bf-banner").addEventListener("click", () => render("Black Friday"));
-}
 const cats = ["Todos", ...Object.keys(SERVICES)];
 const card = (s, h = 4) => `
     <article class="svc${s.img ? ' has-img' : ''}">${s.img ? `<img class="svc-img" src="${IMG[s.img]}" alt="${t(IMG_ALT[s.img]) || t(s.name)}" loading="lazy" width="124" height="58">` : ''}<div class="svc-body">
@@ -148,7 +131,6 @@ const card = (s, h = 4) => `
       <p>${t(s.desc)}</p>${s.retoque ? `<p class="ret">${t("Retoque (3ª semana):")} <b>${fmt(s.retoque)}</b></p>` : ''}
       <div class="meta"><span>${s.time ? '⏱ ' + s.time : ''}</span>
         ${s.product ? `<span class="instore">${t("Producto · venta en el centro")}</span>`
-          : s.wa ? `<a href="https://wa.me/${WHATSAPP}?text=${encodeURIComponent(t("Hola! Quiero reservar la promo de Black Friday: ") + t(s.name) + " (" + fmt(s.price) + ")")}" target="_blank" rel="noopener">${t("Reservar por WhatsApp →")}</a>`
           : `<a href="${BOOKING_URL}" target="_blank" rel="noopener">${t("Reservar →")}</a>`}</div>
     </div></article>`;
 const group = (cat, showTitle) => {
@@ -160,7 +142,7 @@ function render(cat){
   tabsEl.querySelectorAll(".tab").forEach(t => t.setAttribute("aria-pressed", String(t.dataset.cat === cat)));
   listEl.innerHTML = cat === "Todos" ? Object.keys(SERVICES).map(c => group(c, true)).join("") : group(cat, false);
 }
-tabsEl.innerHTML = cats.map(c => `<button type="button" class="tab${c === "Black Friday" ? " tab-bf" : ""}" aria-pressed="false" data-cat="${c}">${c === "Black Friday" ? "★ Black Friday" : t(c)}</button>`).join("");
+tabsEl.innerHTML = cats.map(c => `<button type="button" class="tab" aria-pressed="false" data-cat="${c}">${t(c)}</button>`).join("");
 tabsEl.addEventListener("click", e => {
   const b = e.target.closest(".tab"); if (!b) return;
   render(b.dataset.cat);

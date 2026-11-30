@@ -474,11 +474,6 @@ HOME = [
  ('"paymentAccepted": "Efectivo, tarjeta de crédito, tarjeta de débito",', '"paymentAccepted": "Efectiu, targeta de crèdit, targeta de dèbit",'),
  ('href="assets/', 'href="/assets/', None), ('src="assets/', 'src="/assets/', None), ('poster="assets/', 'poster="/assets/'),
  ('<script src="/assets/app.js"></script>', '<script src="/assets/i18n-ca.js"></script>\n<script src="/assets/app.js"></script>'),
- # Black Friday
- ('<aside aria-label="Promoción Black Friday">', '<aside aria-label="Promoció Black Friday">'),
- ('Hasta el <b>60% de descuento</b> en tratamientos seleccionados · Para citas hasta el 30 de noviembre · Reserva por WhatsApp', 'Fins al <b>60% de descompte</b> en tractaments seleccionats · Per a cites fins al 30 de novembre · Reserva per WhatsApp'),
- ('Hasta <b>-60%</b> en tratamientos seleccionados', 'Fins a <b>-60%</b> en tractaments seleccionats'),
- ('>Ver promos →<', '>Mira les promos →<'),
  # Portada
  ('<span class="eyebrow">Centro de estética · Badalona</span>', '<span class="eyebrow">Centre d\'estètica · Badalona</span>'),
  ('<h1>Realza tu mirada con <em>naturalidad</em></h1>', '<h1>Realça la teva mirada amb <em>naturalitat</em></h1>'),

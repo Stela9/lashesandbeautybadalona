@@ -201,14 +201,6 @@
     .features{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.feature{padding:14px}.feature .ico{display:none}.feature h3{font-size:1.25rem;margin:4px 0}.feature p{font-size:.82rem}
     .tabs{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;margin:0 -20px 20px;padding:0 20px 6px;scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}.tab{flex:0 0 auto}
     .video-frame{width:min(200px,58%)}}
-  .bf-banner{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;padding:10px 20px;background:linear-gradient(90deg,#0f0e0c,#2a241b 50%,#0f0e0c);color:var(--ivory);text-decoration:none;font-size:.88rem;text-align:center;border-bottom:1px solid var(--accent)}
-  .bf-tag{font-family:"Bebas Neue",sans-serif;letter-spacing:.12em;font-size:1.05rem;background:linear-gradient(90deg,#c9a45e,#f1d79b,#c9a45e);color:#141210;padding:2px 12px;border-radius:4px}
-  .bf-text b{color:#e2c48f}
-  .bf-cta{color:#e2c48f;font-weight:600;white-space:nowrap}
-  .tab-bf{background:#141210 !important;border-color:#c9a45e !important;color:#e2c48f !important;font-weight:600}
-  .tab-bf[aria-pressed="true"]{box-shadow:0 0 0 2px #e2c48f inset}
-  .bf-short{display:none}
-  @media (max-width:760px){.bf-banner{gap:4px 8px;font-size:.8rem;padding:8px 12px;flex-wrap:wrap}.bf-long{display:none}.bf-short{display:inline}.bf-tag{font-size:.9rem;padding:1px 8px;white-space:nowrap}.bf-short,.bf-cta{white-space:nowrap}}
   .svc-body{display:flex;flex-direction:column;gap:2px;flex:1;min-width:0}
   .svc.has-img{flex-direction:row;gap:14px;align-items:flex-start}
   .svc-img{width:124px;height:58px;object-fit:cover;border-radius:10px;flex:0 0 auto;margin-top:3px;box-shadow:0 0 0 1px var(--line)}

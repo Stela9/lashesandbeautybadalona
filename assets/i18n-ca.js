@@ -6,9 +6,7 @@ window.I18N_CA = {
   /* --- Botons, missatges i rètols --- */
   "Hola! Me gustaría pedir información sobre vuestros servicios 😊": "Hola! M'agradaria demanar informació sobre els vostres serveis 😊",
   "Hola! Me gustaría comprar una tarjeta regalo 🎁": "Hola! M'agradaria comprar una targeta regal 🎁",
-  "Hola! Quiero reservar la promo de Black Friday: ": "Hola! Vull reservar la promo de Black Friday: ",
   "Reservar →": "Reserva →",
-  "Reservar por WhatsApp →": "Reserva per WhatsApp →",
   "Producto · venta en el centro": "Producte · venda al centre",
   "Retoque (3ª semana):": "Retoc (3a setmana):",
   "desde": "des de",
@@ -28,8 +26,6 @@ window.I18N_CA = {
   "Tratamientos corporales": "Tractaments corporals",
 
   /* --- Apartats i notes --- */
-  "Promociones Black Friday": "Promocions Black Friday",
-  "Para citas hasta el 30 de noviembre.": "Per a cites fins al 30 de novembre.",
   "Diseño y depilación con hilo": "Disseny i depilació amb fil",
   "Laminado y henna": "Laminat i henna",
   "Extensiones express": "Extensions express",
@@ -52,15 +48,8 @@ window.I18N_CA = {
   "1 gratis": "1 gratis",
   "Regalo": "Regal",
 
-  /* --- Black Friday --- */
-  "Microblading / micropigmentación de cejas": "Microblading / micropigmentació de celles",
-  "Cejas perfectas y naturales a un precio único. Incluye un retoque a las 4 semanas.": "Celles perfectes i naturals a un preu únic. Inclou un retoc a les 4 setmanes.",
-  "Remodelación corporal I-MODEL · Bono 10 sesiones": "Remodelació corporal I-MODEL · Bo de 10 sessions",
-  "Tonificación, reducción de celulitis, quema de grasa y moldeado de la figura. Precio normal: 49 € por sesión. Bono válido durante 1 año desde la compra.": "Tonificació, reducció de cel·lulitis, crema de greixos i modelatge de la figura. Preu normal: 49 € per sessió. Bo vàlid durant 1 any des de la compra.",
-  "Dermapen con exosomas · Bono 4 sesiones": "Dermapen amb exosomes · Bo de 4 sessions",
-  "Regeneración anti-edad extrema: más firmeza y elasticidad, menos arrugas y poros. Precio normal: 79 € por sesión. Bono válido durante 1 año desde la compra.": "Regeneració antiedat extrema: més fermesa i elasticitat, menys arrugues i porus. Preu normal: 79 € per sessió. Bo vàlid durant 1 any des de la compra.",
+  /* --- Tractaments facials --- */
   "Hydraface – limpieza facial profunda": "Hydraface – neteja facial profunda",
-  "Limpieza profunda, dermoabrasión, exfoliación, extracción de impurezas e hidratación.": "Neteja profunda, dermoabrasió, exfoliació, extracció d'impureses i hidratació.",
 
   /* --- Celles --- */
   "Depilación de cejas con hilo": "Depilació de celles amb fil",

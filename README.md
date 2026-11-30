@@ -8,8 +8,7 @@ Web: https://lashesandbeautybadalona.es — sitio estático publicado con Cloudf
 | Archivo | Para qué sirve |
 |---|---|
 | `index.html` | Página completa (textos, estilos y estructura) |
-| `assets/app.js` | Carta de servicios y precios (`SERVICES`), Black Friday, menú móvil, mapa, blog |
-| `assets/bf.js` | Oculta el aviso de Black Friday cuando pasa la fecha (`data-hasta` del aviso en `index.html`) |
+| `assets/app.js` | Carta de servicios y precios (`SERVICES`), menú móvil, mapa, blog |
 | `assets/img/` | Fotos de servicios e imagen para compartir (`og-image.jpg`) |
 | `assets/video/` | Vídeo del centro y su imagen de portada |
 | `assets/fonts/` | Tipografías (servidas desde la propia web, sin Google Fonts) |
